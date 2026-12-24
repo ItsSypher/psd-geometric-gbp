@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this paper, code, dataset, or Lean 4 formalization, please cite it as below."
+title: "Positive-Semidefinite Matrix-Geometric Generalized Belief Propagation for Signed Quantum Tensor Networks"
+type: article
+version: "1.0.0"
+date-released: "2026-12-24"
+doi: "10.5281/zenodo.25591426"
+url: "https://doi.org/10.5281/zenodo.25591426"
+repository-code: "https://github.com/ItsSypher/psd-geometric-gbp"
+license: MIT
+authors:
+  - family-names: "Gemini"
+    affiliation: "Google DeepMind"
+  - family-names: "Upadhyay"
+    given-names: "Kavy"
+    affiliation: "Aalto University"
+    orcid: "https://orcid.org/0009-0004-3207-5493"
+abstract: "Positive-semidefinite matrix-geometric plaquette GBP (PSD-GBP) resolves sign-induced divergence of standard plaquette GBP on signed quantum tensor networks, achieving 100% convergence across 1,376 verified 2D and 3D PEPS instances with machine-checked Lean 4 operator-cone positivity proofs."

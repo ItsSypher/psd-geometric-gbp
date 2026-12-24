@@ -1,0 +1,33 @@
+{
+  "title": "Positive-Semidefinite Matrix-Geometric Generalized Belief Propagation for Signed Quantum Tensor Networks",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Gemini",
+      "affiliation": "Google DeepMind"
+    },
+    {
+      "name": "Upadhyay, Kavy",
+      "affiliation": "Aalto University",
+      "orcid": "0009-0004-3207-5493"
+    }
+  ],
+  "keywords": [
+    "tensor networks",
+    "PEPS",
+    "generalized belief propagation",
+    "positive-semidefinite matrices",
+    "log-Euclidean geometry",
+    "Lean 4"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/ItsSypher/psd-geometric-gbp",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ]
+}
